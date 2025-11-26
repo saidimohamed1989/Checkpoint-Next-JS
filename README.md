@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mon Portfolio
 
-## Getting Started
+Un site web de portfolio construit avec Next.js, présentant mes compétences, projets et informations de contact.
 
-First, run the development server:
+## Fonctionnalités
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Accueil** : Section d'introduction avec photo de profil.
+- **À propos** : Informations personnelles et compétences.
+- **Projets** : Galerie de projets avec images et descriptions.
+- **Contact** : Formulaire de contact.
+- **Navigation** : Menu de navigation entre les pages.
+- **Responsive** : Design adaptatif pour mobile et desktop.
+- **Styling** : Utilisation de modules CSS pour le styling.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies utilisées
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Next.js 16
+- React 19
+- CSS Modules
+- Next.js Image component pour l'optimisation des images
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Démarrage
 
-## Learn More
+1. Installez les dépendances :
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. Lancez le serveur de développement :
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Images
 
-## Deploy on Vercel
+Ajoutez vos images dans le dossier `public/` :
+- `profile.jpg` : Photo de profil
+- `project1.jpg`, `project2.jpg`, etc. : Images des projets
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Déploiement
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ce projet peut être déployé facilement sur Vercel :
+
+1. Poussez votre code sur GitHub.
+2. Connectez votre dépôt à Vercel.
+3. Déployez automatiquement.
+
+Ou utilisez d'autres plateformes comme Netlify, Heroku, etc.
+
+## Personnalisation
+
+- Modifiez les contenus dans les fichiers `app/page.js`, `app/about/page.js`, etc.
+- Ajustez les styles dans les fichiers `.module.css`.
+- Ajoutez plus de projets dans `app/projects/page.js`.
